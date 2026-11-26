@@ -1,51 +1,51 @@
 {
- "updated": "2026-11-23T07:50:00Z",
+ "updated": "2026-11-26T08:28:58Z",
  "sources": {
   "kredit": {
    "ok": true,
-   "at": "2026-11-23T07:47:48Z",
+   "at": "2026-11-26T08:28:46Z",
    "note": "TABEL1_4: 2019-01 s.d. 2026-09 dari 3 lembar",
    "count": 51
   },
   "simpanan": {
    "ok": true,
-   "at": "2026-11-23T07:48:05Z",
+   "at": "2026-11-26T08:28:48Z",
    "note": "TABEL1_17: 2019-01 s.d. 2026-09 dari 6 lembar",
    "count": 35
   },
   "kredit_prov": {
    "ok": true,
-   "at": "2026-11-23T07:48:17Z",
+   "at": "2026-11-26T08:28:52Z",
    "note": "TABEL1_12: 2019-01 s.d. 2026-09 dari 3 lembar",
    "count": 36
   },
   "simpanan_prov": {
    "ok": true,
-   "at": "2026-11-23T07:48:21Z",
+   "at": "2026-11-26T08:28:53Z",
    "note": "TABEL1_19: 2019-01 s.d. 2026-09 dari 4 lembar",
    "count": 39
   },
   "kpr": {
    "ok": true,
-   "at": "2026-11-23T07:49:01Z",
+   "at": "2026-11-26T08:28:55Z",
    "note": "TABEL1_15: 2019-01 s.d. 2026-09 dari 5 lembar",
    "count": 26
   },
   "bunga_kredit": {
    "ok": true,
-   "at": "2026-11-23T07:49:34Z",
+   "at": "2026-11-26T08:28:56Z",
    "note": "TABEL1_26: 2019-01 s.d. 2026-09 dari 4 lembar",
    "count": 21
   },
   "bunga_deposito": {
    "ok": true,
-   "at": "2026-11-23T07:49:50Z",
+   "at": "2026-11-26T08:28:57Z",
    "note": "TABEL1_28: 2019-01 s.d. 2026-09 dari 4 lembar",
    "count": 31
   },
   "bunga_tabungan": {
    "ok": true,
-   "at": "2026-11-23T07:50:00Z",
+   "at": "2026-11-26T08:28:58Z",
    "note": "TABEL1_30: 2019-01 s.d. 2026-09 dari 4 lembar",
    "count": 6
   }
