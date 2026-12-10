@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-07T08:25:26Z",
+ "updated": "2026-12-10T14:32:58Z",
  "sources": {
   "kredit": {
    "ok": true,
-   "at": "2026-12-07T08:24:49Z",
-   "note": "TABEL1_4: 2019-01 s.d. 2026-09 dari 3 lembar",
+   "at": "2026-12-10T14:32:44Z",
+   "note": "TABEL1_4: 2019-01 s.d. 2026-10 dari 3 lembar",
    "count": 51
   },
   "simpanan": {
    "ok": true,
-   "at": "2026-12-07T08:25:04Z",
-   "note": "TABEL1_17: 2019-01 s.d. 2026-09 dari 6 lembar",
+   "at": "2026-12-10T14:32:47Z",
+   "note": "TABEL1_17: 2019-01 s.d. 2026-10 dari 6 lembar",
    "count": 35
   },
   "kredit_prov": {
    "ok": true,
-   "at": "2026-12-07T08:25:07Z",
-   "note": "TABEL1_12: 2019-01 s.d. 2026-09 dari 3 lembar",
+   "at": "2026-12-10T14:32:49Z",
+   "note": "TABEL1_12: 2019-01 s.d. 2026-10 dari 3 lembar",
    "count": 36
   },
   "simpanan_prov": {
    "ok": true,
-   "at": "2026-12-07T08:25:14Z",
-   "note": "TABEL1_19: 2019-01 s.d. 2026-09 dari 4 lembar",
+   "at": "2026-12-10T14:32:50Z",
+   "note": "TABEL1_19: 2019-01 s.d. 2026-10 dari 4 lembar",
    "count": 39
   },
   "kpr": {
    "ok": true,
-   "at": "2026-12-07T08:25:16Z",
-   "note": "TABEL1_15: 2019-01 s.d. 2026-09 dari 5 lembar",
+   "at": "2026-12-10T14:32:54Z",
+   "note": "TABEL1_15: 2019-01 s.d. 2026-10 dari 5 lembar",
    "count": 26
   },
   "bunga_kredit": {
    "ok": true,
-   "at": "2026-12-07T08:25:20Z",
-   "note": "TABEL1_26: 2019-01 s.d. 2026-09 dari 4 lembar",
+   "at": "2026-12-10T14:32:55Z",
+   "note": "TABEL1_26: 2019-01 s.d. 2026-10 dari 4 lembar",
    "count": 21
   },
   "bunga_deposito": {
    "ok": true,
-   "at": "2026-12-07T08:25:25Z",
-   "note": "TABEL1_28: 2019-01 s.d. 2026-09 dari 4 lembar",
+   "at": "2026-12-10T14:32:57Z",
+   "note": "TABEL1_28: 2019-01 s.d. 2026-10 dari 4 lembar",
    "count": 31
   },
   "bunga_tabungan": {
    "ok": true,
-   "at": "2026-12-07T08:25:26Z",
-   "note": "TABEL1_30: 2019-01 s.d. 2026-09 dari 4 lembar",
+   "at": "2026-12-10T14:32:58Z",
+   "note": "TABEL1_30: 2019-01 s.d. 2026-10 dari 4 lembar",
    "count": 6
   }
  }

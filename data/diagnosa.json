@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-07T08:25:26Z",
+ "updated": "2026-12-10T14:32:58Z",
  "tabel": {
   "kredit": {
    "lembar": [
     "2017-06",
     "2025-03",
-    "2026-09",
-    "2026-09",
-    "2026-09"
+    "2026-10",
+    "2026-10",
+    "2026-10"
    ],
    "dipakai": [
     "2017-06",
     "2025-03",
-    "2026-09 (3 lembar digabung)"
+    "2026-10 (3 lembar digabung)"
    ],
    "gagal": [
-    "2026-09: kelompok bank tidak lengkap (persero, bpd)",
-    "2026-09: kelompok bank tidak lengkap (busn, kcba)",
-    "2026-09: kelompok bank tidak lengkap (bpr, total)"
+    "2026-10: kelompok bank tidak lengkap (persero, bpd)",
+    "2026-10: kelompok bank tidak lengkap (busn, kcba)",
+    "2026-10: kelompok bank tidak lengkap (bpr, total)"
    ],
    "info_lembar": [
     {
@@ -1071,14 +1071,14 @@
     {
      "nama": "I.4_1",
      "baris": 57,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -1165,6 +1165,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -1175,7 +1179,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.4 OUTSTANDING OF LOAN/CREDITS IN RUPIAH AND FOREIGN CURRENCY OF COMMERCIAL AND RURAL BANKS BY GROUP OF BANKS AND ECONOMIC SECTOR"
       ],
       [
@@ -1185,7 +1189,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -1200,19 +1204,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND ECONOMIC SECTOR"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -1259,14 +1263,14 @@
     {
      "nama": "I.4_2",
      "baris": 57,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -1353,6 +1357,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -1363,7 +1371,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.4 OUTSTANDING OF LOAN/CREDITS IN RUPIAH AND FOREIGN CURRENCY OF COMMERCIAL AND RURAL BANKS BY GROUP OF BANKS AND ECONOMIC SECTOR"
       ],
       [
@@ -1373,7 +1381,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -1388,19 +1396,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND ECONOMIC SECTOR"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -1447,14 +1455,14 @@
     {
      "nama": "I.4_3",
      "baris": 57,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -1541,6 +1549,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -1551,7 +1563,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.4 OUTSTANDING OF LOAN/CREDITS IN RUPIAH AND FOREIGN CURRENCY OF COMMERCIAL AND RURAL BANKS BY GROUP OF BANKS AND ECONOMIC SECTOR"
       ],
       [
@@ -1561,7 +1573,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -1576,19 +1588,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND ECONOMIC SECTOR"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -1636,253 +1648,253 @@
    "struktur_lembar_terbaru": [
     [
      "Bank Perkreditan Rakyat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Berdasarkan Lapangan Usaha",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pertanian, Kehutanan & Perikanan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pertambangan dan Penggalian",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Industri Pengolahan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pengadaan Listrik dan Gas",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pengadaan Air, Pengelolaan Sampah, Limbah dan Daur Ulang",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Perdagangan Besar dan Eceran, Reparasi Mobil dan Motor",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Transportasi dan Pergudangan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Penyediaan Akomodasi dan Minum",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Informasi dan Komunikasi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Keuangan dan Asuransi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Perusahaan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Pendidikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Kesehatan dan Kegiatan Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Kepada Bukan Lapangan Usaha (Konsumsi Rumah Tangg",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Rumah Tinggal",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Flat dan Apartemen",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Rumah Toko (Ruko) dan Rumah Kantor (Ruka",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kendaraan Bermotor",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jumlah (1 s.d",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Berdasarkan Lapangan Usaha",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pertanian, Kehutanan & Perikanan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pertambangan dan Penggalian",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Industri Pengolahan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pengadaan Listrik dan Gas",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pengadaan Air, Pengelolaan Sampah, Limbah dan Daur Ulang",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Perdagangan Besar dan Eceran, Reparasi Mobil dan Motor",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Transportasi dan Pergudangan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Penyediaan Akomodasi dan Minum",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Informasi dan Komunikasi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Keuangan dan Asuransi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Perusahaan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Administrasi Pemerintahan, Pertahanan dan Jaminan Sosial Wajib",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Pendidikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Kesehatan dan Kegiatan Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jasa Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Kepada Bukan Lapangan Usaha (Konsumsi Rumah Tangg",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Rumah Tinggal",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Flat dan Apartemen",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Rumah Toko (Ruko) dan Rumah Kantor (Ruka",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kendaraan Bermotor",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Lainnya",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Sejak Januari 2025 terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT). - Sejak Januari 2025 terdapat penyesuaian cakupan sumber data terkait klasifikasi sektor KBLI sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT) yang menggunakan KBLI 2015",
@@ -1897,16 +1909,16 @@
     "2009-12",
     "2017-06",
     "2025-03",
-    "2026-09",
-    "2026-09"
+    "2026-10",
+    "2026-10"
    ],
    "dipakai": [
     "2003-12",
     "2009-12",
     "2017-06",
     "2025-03",
-    "2026-09",
-    "2026-09"
+    "2026-10",
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -3959,14 +3971,14 @@
     {
      "nama": "1.17_1",
      "baris": 49,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -4053,6 +4065,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -4063,7 +4079,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.17 OUTSTANDING OF PRIVATE DEPOSITS OF COMMERCIAL AND RURAL BANKS BY GROUP OF BANKS AND TYPE OF DEPOSITS"
       ],
       [
@@ -4073,7 +4089,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -4088,19 +4104,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF DEPOSITS"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -4147,14 +4163,14 @@
     {
      "nama": "1.17_2",
      "baris": 41,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -4241,6 +4257,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -4251,7 +4271,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.17 OUTSTANDING OF PRIVATE DEPOSITS OF COMMERCIAL AND RURAL BANKS BY GROUP OF BANKS AND TYPE OF DEPOSITS"
       ],
       [
@@ -4261,7 +4281,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -4276,19 +4296,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF DEPOSITS"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -4336,128 +4356,128 @@
    "struktur_lembar_terbaru": [
     [
      "Rupiah Valuta Asing",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Persero",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Pemerintah Daerah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Swasta Nasional",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kantor Cabang dari Bank yang Berkedudukan di Luar Negeri",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Perkreditan Rakyat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jumlah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Memo Items",
@@ -4466,43 +4486,43 @@
     ],
     [
      "Pemerintah Pusat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bukan Penduduk",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Giro",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Tabungan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Deposito",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sejak Januari 2025, terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT)",
@@ -4515,12 +4535,12 @@
    "lembar": [
     "2018-02",
     "2025-02",
-    "2026-09"
+    "2026-10"
    ],
    "dipakai": [
     "2018-02",
     "2025-02",
-    "2026-09"
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -5605,14 +5625,14 @@
     {
      "nama": "1.12",
      "baris": 42,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -5699,6 +5719,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -5709,7 +5733,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.12 OUTSTANDING OF LOANS/CREDITS IN RUPIAH AND FOREIGN CURRENCY OF COMMERCIAL AND RURAL BANKS BY PROJECT LOCATION OF PROVINCES"
       ],
       [
@@ -5719,7 +5743,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -5734,19 +5758,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "PROVINCE"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -5794,178 +5818,178 @@
    "struktur_lembar_terbaru": [
     [
      "Nanggroe Aceh Darussalam",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Riau",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jambi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bangka Belitung",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bengkulu",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Lampung",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Banten",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "D.K.I. Jakarta",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "D.I. Yogyakarta",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bali",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Nusa Tenggara Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Nusa Tenggara Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Gorontalo",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Tenggara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Maluku Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Maluku",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Papua",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Papua Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kepulauan Riau",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jumlah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sampai dengan Juli 2000, termasuk Provinsi Timor Timur. Sejak Mei 2014 terdapat perubahan cakupan dan klarifikasi data Dana dan Kredit berkaitan dengan implementasi Laporan Bulanan Bank Umum Syariah (LBUS) berdasarkan Laporan Stabilitas Moneter dan Sistem Keuangan (LSMK). Penjelasan lebih lanjut terdapat di Metadata",
@@ -5979,13 +6003,13 @@
     "2018-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "dipakai": [
     "2018-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -7654,14 +7678,14 @@
     {
      "nama": "1.19",
      "baris": 45,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -7748,6 +7772,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -7758,7 +7786,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.19 OUTSTANDING OF PRIVATE DEPOSITS IN RUPIAH AND FOREIGN CURRENCY OF COMMERCIAL AND RURAL BANKS BY PROVINCES"
       ],
       [
@@ -7768,7 +7796,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -7783,19 +7811,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "PROVINCE"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -7843,178 +7871,178 @@
    "struktur_lembar_terbaru": [
     [
      "Nanggroe Aceh Darussalam",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Riau",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jambi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sumatera Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bangka Belitung",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bengkulu",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Lampung",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Banten",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "D.K.I. Jakarta",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "D.I. Yogyakarta",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jawa Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bali",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Nusa Tenggara Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Nusa Tenggara Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Timur",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Gorontalo",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Tengah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Selatan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Tenggara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Maluku Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Maluku",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Papua",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Papua Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sulawesi Barat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kepulauan Riau",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kalimantan Utara",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jumlah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Memo Items",
@@ -8023,13 +8051,13 @@
     ],
     [
      "Pemerintah Pusat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bukan Penduduk",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sampai dengan Juli 2000, termasuk Provinsi Timor Timur. Sejak Mei 2014 terdapat perubahan cakupan dan klarifikasi data Dana dan Kredit berkaitan dengan implementasi Laporan Bulanan Bank Umum Syariah (LBUS) berdasarkan Laporan Stabilitas Moneter dan Sistem Keuangan (LSMK). Penjelasan lebih lanjut terdapat di Metadata",
@@ -8043,15 +8071,15 @@
     "2009-12",
     "2017-06",
     "2025-03",
-    "2026-09",
-    "2026-09"
+    "2026-10",
+    "2026-10"
    ],
    "dipakai": [
     "2009-12",
     "2017-06",
     "2025-03",
-    "2026-09",
-    "2026-09"
+    "2026-10",
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -9545,14 +9573,14 @@
     {
      "nama": "1.15_1",
      "baris": 57,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -9639,6 +9667,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -9649,7 +9681,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.15 OUTSTANDING OF PROPERTY LOANS/CREDITS OF COMMERCIAL BANKS AND RURAL BANK BY GROUP OF BANKS AND TYPE OF UTILIZATION"
       ],
       [
@@ -9659,7 +9691,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -9674,19 +9706,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF UTILIZATION"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -9733,14 +9765,14 @@
     {
      "nama": "1.15_2",
      "baris": 32,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -9827,6 +9859,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -9837,7 +9873,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.15 OUTSTANDING OF PROPERTY LOANS/CREDITS OF COMMERCIAL BANKS AND RURAL BANK BY GROUP OF BANKS AND TYPE OF UTILIZATION"
       ],
       [
@@ -9847,7 +9883,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Billions of Rp)"
       ],
       [
@@ -9862,19 +9898,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF UTILIZATION"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -9922,128 +9958,128 @@
    "struktur_lembar_terbaru": [
     [
      "Rupiah dan Valas",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Persero",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Pemerintah Daerah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Swasta Nasional",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kantor Cabang dari Bank yang Berkedudukan di Luar Negeri",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Perkreditan Rakyat",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Jumlah (1 s.d",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Konstruksi",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- Kredit Real Estate",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "- KPR dan KPA",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sejak Januari 2025 terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT)",
@@ -10057,13 +10093,13 @@
     "2018-12",
     "2020-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "dipakai": [
     "2018-12",
     "2020-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -11732,14 +11768,14 @@
     {
      "nama": "1.26",
      "baris": 27,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -11826,6 +11862,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -11836,7 +11876,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.26 INTEREST RATE OF RUPIAH LOANS BY GROUP OF BANKS AND TYPE OF LOANS"
       ],
       [
@@ -11846,7 +11886,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Percent Per Annum)"
       ],
       [
@@ -11861,19 +11901,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF LOANS"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -11926,18 +11966,18 @@
     ],
     [
      "Pinjaman Modal Kerja Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Investasi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Konsumsi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Pemerintah Daerah",
@@ -11946,18 +11986,18 @@
     ],
     [
      "Pinjaman Modal Kerja Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Investasi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Konsumsi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Swasta Nasional",
@@ -11966,18 +12006,18 @@
     ],
     [
      "Pinjaman Modal Kerja Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Investasi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Konsumsi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kantor Cabang dari Bank yang Berkedudukan di Luar Negeri",
@@ -11986,18 +12026,18 @@
     ],
     [
      "Pinjaman Modal Kerja Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Investasi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Konsumsi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Umum",
@@ -12006,18 +12046,18 @@
     ],
     [
      "Pinjaman Modal Kerja Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Investasi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Pinjaman Konsumsi Yang Diberikan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sejak Januari 2025 terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT)",
@@ -12031,13 +12071,13 @@
     "2008-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "dipakai": [
     "2008-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -13706,14 +13746,14 @@
     {
      "nama": "1.28",
      "baris": 37,
-     "kolom": 29,
+     "kolom": 30,
      "header": 4,
      "blok": [
       [
        4,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -13800,6 +13840,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -13810,7 +13854,7 @@
       ],
       [
        0,
-       16,
+       17,
        "I.28 INTEREST RATE OF TIME DEPOSITS IN RUPIAH BY GROUP OF BANKS AND TYPE OF MATURITY"
       ],
       [
@@ -13820,7 +13864,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Percent Per Annum)"
       ],
       [
@@ -13835,19 +13879,19 @@
       ],
       [
        3,
-       24,
+       25,
        "2026"
       ],
       [
        3,
-       27,
+       28,
        "GROUP OF BANKS AND TYPE OF MATURITY"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -13900,28 +13944,28 @@
     ],
     [
      "1 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "3 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "6 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "12 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "24 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Pemerintah Daerah",
@@ -13930,28 +13974,28 @@
     ],
     [
      "1 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "3 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "6 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "12 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "24 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Swasta Nasional",
@@ -13960,28 +14004,28 @@
     ],
     [
      "1 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "3 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "6 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "12 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "24 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kantor Cabang dari Bank yang Berkedudukan di Luar Negeri",
@@ -13990,28 +14034,28 @@
     ],
     [
      "1 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "3 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "6 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "12 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "24 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Umum",
@@ -14020,28 +14064,28 @@
     ],
     [
      "1 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "3 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "6 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "12 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "24 Bulan",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sejak Januari 2025 terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT)",
@@ -14055,13 +14099,13 @@
     "2008-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "dipakai": [
     "2008-12",
     "2019-03",
     "2025-03",
-    "2026-09"
+    "2026-10"
    ],
    "gagal": [],
    "info_lembar": [
@@ -15720,14 +15764,14 @@
     {
      "nama": "1.30",
      "baris": 13,
-     "kolom": 29,
+     "kolom": 30,
      "header": 5,
      "blok": [
       [
        5,
        "2025-01",
-       "2026-09",
-       21
+       "2026-10",
+       22
       ]
      ],
      "sel_header": [
@@ -15814,6 +15858,10 @@
       [
        24,
        "Sep"
+      ],
+      [
+       25,
+       "Oct"
       ]
      ],
      "sel_atas": [
@@ -15824,7 +15872,7 @@
       ],
       [
        1,
-       16,
+       17,
        "(Percent Per Annum)"
       ],
       [
@@ -15839,19 +15887,19 @@
       ],
       [
        4,
-       24,
+       25,
        "2026"
       ],
       [
        4,
-       27,
+       28,
        "GROUP OF BANKS"
       ]
      ],
      "bulan": [
       "2025-01",
-      "2026-09",
-      21
+      "2026-10",
+      22
      ],
      "contoh_baris": [
       [
@@ -15899,28 +15947,28 @@
    "struktur_lembar_terbaru": [
     [
      "Bank Persero",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Pemerintah Daerah",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Swasta Nasional",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Kantor Cabang dari Bank yang Berkedudukan di Luar Negeri",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Bank Umum",
-     21,
-     "2026-09"
+     22,
+     "2026-10"
     ],
     [
      "Sejak Januari 2025 terdapat perubahan klasifikasi pengelompokan bank dari Bank Asing dan Bank Campuran menjadi Kantor Cabang Dari Bank Yang Berkedudukan Di Luar Negeri sehubungan dengan implementasi Laporan Bank Umum Terintegrasi (LBUT)",
